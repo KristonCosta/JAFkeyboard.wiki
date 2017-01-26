@@ -1,2 +1,9 @@
-Two main controllers were considered, the arduino pro micro and the teensy 3.2. The teensy was chosen due to it having a large amount of support from the keyboard community.
+ARM based controllers are not as well supported as the AVR based controllers. 
+
+ARM: Teensy 3.0+
+
+AVR: Teensy 2.0. Micro
+
+The micro is likely a good choice due to availability in Canada vs the Teensy 2.0. Additional research needs to be done on the number of pins available on the micro being enough.
+
 
