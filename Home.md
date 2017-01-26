@@ -1,3 +1,5 @@
+It's likely easier to just start by designing a plate that defines the keyboard layout and then handwire the rest. PCB creation would be time intensive and costly in comparison - especially considering this is just something made for fun and not for production.
+
 
 ## Useful links
 
