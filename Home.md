@@ -1,12 +1,21 @@
 
 ## Useful links
 
+https://deskthority.net/workshop-f7/workshop-threads-of-interest-t7192.html
+https://geekhack.org/index.php?topic=69582.0
+
 ### Getting started
 https://deskthority.net/workshop-f7/building-a-custom-keyboard-from-the-ground-up-t5761.html
+
+### Sourcing
+
+#### Controllers
+https://www.pjrc.com/teensy/
 
 ### Firmwares
 https://github.com/jackhumbert/qmk_firmware/ (useful: http://qmk.sized.io/)
 
 ### General construction
+https://deskthority.net/workshop-f7/tutorial-rebuilding-designing-thinkpad-keyboard-t7431.html
 https://deskthority.net/workshop-f7/brownfox-step-by-step-t6050.html
 https://deskthority.net/workshop-f7/custom-65-finally-finished-t5663.html
