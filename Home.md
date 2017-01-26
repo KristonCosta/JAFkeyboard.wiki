@@ -23,7 +23,7 @@ https://deskthority.net/workshop-f7/custom-65-finally-finished-t5663.html
 
 ## Steps that need to be figured out
 
-Which controller is going to be used?
-What layout is the keyboard going to have?
-How do you properly design the plate?
-Where to get dsa keycaps?
+* Which controller is going to be used?
+* What layout is the keyboard going to have?
+* How do you properly design the plate?
+* Where to get dsa keycaps?
